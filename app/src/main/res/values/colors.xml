@@ -2,6 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="ColorPrimary">#5a7e8c</color>
-    <color name="ColorAccent">#ccd7dc</color>
+    <color name="ColorPrimary">#3f3f3f</color>
+    <color name="ColorPrimaryDark">#3f3f3f</color>
+    <color name="ColorAccent">#ffffff</color>
 </resources>
